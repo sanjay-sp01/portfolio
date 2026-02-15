@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>My Dark Portfolio</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', sans-serif;
+        }
+
+        body {
+            background: black;
+            color: #ffffff;
+        }
+
+        header {
+            background: #1a1a1a;
+            padding: 20px;
+            text-align: center;
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.5);
+        }
+
+        header h1 {
+            font-size: 32px;
+            color: #00adb5;
+        }
+
+        .container {
+            width: 85%;
+            margin: 50px auto;
+            text-align: center;
+        }
+
+        .profile-img {
+            width: 180px;
+            height: 180px;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 4px solid #00adb5;
+            box-shadow: 0 0 20px #00adb5;
+        }
+
+        .about {
+            margin-top: 30px;
+        }
+
+        .about h2 {
+            font-size: 26px;
+            margin-bottom: 15px;
+            color: #00adb5;
+        }
+
+        .about p {
+            font-size: 17px;
+            line-height: 1.6;
+            max-width: 700px;
+            margin: auto;
+            color: #cccccc;
+        }
+
+        .video-section {
+            margin-top: 50px;
+        }
+
+        .video-section h2 {
+            margin-bottom: 20px;
+            color: #00adb5;
+        }
+
+        video {
+            width: 50%;
+            max-width: 600px;
+            border-radius: 10px;
+            box-shadow: 0 0 20px rgba(0, 173, 181, 0.4);
+        }
+
+        footer {
+            margin-top: 60px;
+            padding: 15px;
+            background: #1a1a1a;
+            text-align: center;
+            color: #888;
+        }
+
+        /* Smooth hover effect */
+        .profile-img:hover {
+            transform: scale(1);
+            transition: 0.2s ease;
+        }
+
+        @media (max-width: 768px) {
+            .container {
+                width: 95%;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>My Portfolio</h1>
+    </header>
+
+    <div class="container">
+
+        <!-- Profile Photo -->
+        <img src="photo.png.jpeg" alt="My Photo" class="profile-img">
+
+        <!-- About Me -->
+        <div class="about">
+            <h2>About Me</h2>
+            <p>
+                Hello! My name is S.Sanjay prakash.I am an Electronics and Communication Engineering (ECE) student with
+                a growing passion for web development. While my academic background is rooted in electronics and
+                communication systems, I discovered a strong interest in designing and building websites. I enjoy
+                creating user-friendly and visually appealing web applications, and I am continuously learning new
+                technologies to improve my skills. My goal is to build a successful career in web development and
+                contribute to innovative digital solutions. I am a passionate who enjoys learning new technologies and
+                 building creative projects.
+                I am especially interested in web development and designing modern websites.
+            </p>
+        </div>
+
+        <!-- Intro Video -->
+        <div class="video-section">
+            <h2>Introduction Video</h2>
+            <video controls>
+                <source src="VID20260215204850.mp4" type="video/mp4">
+                Your browser does not support the video tag.
+            </video>
+        </div>
+
+    </div>
+    
+    <footer>
+        <p>© 2026 My Portfolio | Designed by Sanjay prakash</p>
+    </footer>
+
+</body>
+
+</html>
